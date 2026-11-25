@@ -11,12 +11,11 @@
     </head>
     <body>
         <!--container-->
-        <div class="container-fluid" style="border:3px solid blue;height:600px">
-         <!--sidebar-->
+        <div class="container-fluid"> 
             <div class="sidebar"> 
                     <!--brand name-->
                     <div class="brand-name">
-                        <h5 brand-name-h5>Jayden Myles</h5>
+                        <h5 class="brand-name-h5">Jayden Myles</h5>
                         <p class="brand-name-paragraph">Full-stack Developer</p>
                     </div>
 
@@ -59,7 +58,7 @@
 
                     <!--social-media-icons-->
                     <div class="social-media">
-                        <ul class="social-icon-list">
+                        <ul class="social-icons-list">
                             <li>
                                 <a href="#">
                                   <i class="fa-brands fa-github"></i>  
@@ -86,25 +85,45 @@
                 </div>
 
                 <!--main-body-->
-                <div class="main-body">
+            <div class="main-body">
+
+                <section class="body-section">
                     <div class="row">
-                        <div class="col-sm-6" style="border:2px solid #001a33;height:50px">
+                        <div class="col-sm-6" >
                             <h6>WELCOME TO MY PORTFOLIO</h6>
-                            <h1>Hi, I'm</h1>
-                            <h1>Jayden Myles</h1>
-                            <h3>Full-Stack Developer & Cybersecurity Analyst</h3>
-                            <a href="portffolio.html" class="btn btn-primary">
+                            <h1 class="hi">Hi, I'm <span class="name">Jayden Myles</span></h1>
+                            <h5 style="color:#00ccff">Full-Stack Developer & Cybersecurity Analyst</h5>
+                            <p style="padding-top: 20px; padding-bottom: 20px;">I craft clean, performant web experiences-from pixel-perfect
+                                 interfaces to robust back-end systems. Turning ideas into 
+                                digital reality, one line of code at a time.
+                            </p>
+                            <a style="color: #ffffff" href="portffolio.html" class="btn btn-primary me-3">
                                 View My Work 
                             </a>
-                            <a href="portfolio.html" class="btn btn-light">
+                            <a style=color:#00ccff; href="portfolio.html" class="btn btn-light">
                                 Hire Me
                             </a>
                         </div>
-                        <div class="col-sm-6" style="border:2px solid #001a33;height:50px">
-                            <img src="images/image.png" width="250px" height="250px" alt="profile image">
+                        <div class="col-sm-6">
+                            <img class="brand-image"src="images/image.png" width="300px" height="300px" alt="profile image">
                         </div>
-                    </div>    
-              </div>
+                    </div>
+                </section>
+                <section class="footer">
+                    <div class="row">
+                        <div>
+                            <div class="col-sm-12">
+                                <p>
+                                    <center class="footer-paragraph">
+                                        @Jayden Myles 2026
+                                    </center>
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>                    
+                </section>
+            </div>
         </div>
     </body>
 </html>

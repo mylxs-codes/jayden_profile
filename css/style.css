@@ -39,8 +39,8 @@ body{
     padding-top: 25px;
     padding-bottom: 25px;
     padding-left: 45px;
-    border: 2px solid red; 
 }
+    
 
 .brand-sidebar-image{
 height: 80px;
@@ -52,7 +52,7 @@ border-radius: 40px;
 }
 .side-menu-items{
     list-style-type: none;
-    border: 2px solid yellowgreen; 
+    
     
 }
 
@@ -72,7 +72,8 @@ border-radius: 40px;
     text-decoration: none;
 }
 .social-media{
-   border: 2px solid green; 
+   margin-top: 20px;
+   
 }
 .social-icon-list{
     list-style-type: none;
@@ -83,33 +84,19 @@ border-radius: 40px;
 }
 
 .social-icon-list a{
-    color: var(--white-color);
-    font-size: 17px;
+  color: var(--white-color);
+  font-size: 17px;  
 }
 
 /*END OF SIDEBAR*/
 
 
 .main-body{
-    padding-left: 300px;
+ padding-left: 300px;
+}
+/*FOOTER STYLES*/
 
+.footer-paragraph{
+    color: #a3c2c2;
 }
-
-h6{
-    color: var(--cyan-color)
-}
-h1{
-    color: var(--white-color)
-    
-}
-
-h2{
-    color: var(--orange-color);
-    
-    ;
-}
-h3{
-    color: var(--cyan-color);
-    font-size: 20px;
-    font-weight: 900 ;
-}
+/*END OF FOOTER STYLES*/
